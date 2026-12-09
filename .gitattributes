@@ -1,0 +1,4 @@
+# 统一使用 LF，避免 Windows 检出后 run.sh 在容器里报 bad interpreter
+* text=auto eol=lf
+*.png binary
+*.jpg binary
