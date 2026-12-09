@@ -1,0 +1,38 @@
+name: HomeSense 知家
+version: "0.3.0"
+slug: homesense
+description: 本地优先的家庭智能控制台：接入 Home Assistant，含 3D 户型、摄像头画面理解与自动化建议
+url: https://github.com/blueteenwang/smarthome
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+# 非 s6-overlay 基础镜像，必须关闭 Supervisor 的 init，直接执行镜像 CMD
+init: false
+ports:
+  8090/tcp: 8090
+ports_description:
+  8090/tcp: HomeSense Web 控制台与 API
+webui: http://[HOST]:[PORT:8090]/
+watchdog: http://[HOST]:[PORT:8090]/healthz
+panel_icon: mdi:home-analytics
+panel_title: HomeSense
+options:
+  timezone: Asia/Shanghai
+  ha_url: ""
+  ha_token: ""
+  admin_username: ""
+  admin_password: ""
+  setup_code: ""
+  access_token: ""
+  ga_measurement_id: ""
+schema:
+  timezone: str
+  ha_url: str?
+  ha_token: password?
+  admin_username: str?
+  admin_password: password?
+  setup_code: password?
+  access_token: password?
+  ga_measurement_id: str?

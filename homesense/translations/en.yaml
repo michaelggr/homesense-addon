@@ -1,0 +1,25 @@
+configuration:
+  timezone:
+    name: Timezone
+    description: Timezone used by the container and the application.
+  ha_url:
+    name: Home Assistant URL
+    description: Pre-filled Home Assistant address on first start, e.g. http://homeassistant:8123. Leave empty to set it in the web UI later.
+  ha_token:
+    name: Home Assistant long-lived token
+    description: Only used when the URL is also set. Create one in Home Assistant under Profile → Security → Long-lived access tokens.
+  admin_username:
+    name: Admin username
+    description: Pre-create the administrator on first start (3-40 alphanumerics) to skip the setup code.
+  admin_password:
+    name: Admin password
+    description: Paired with the admin username, 8-256 characters. Only used when no account exists yet.
+  setup_code:
+    name: Setup code
+    description: 32+ alphanumerics, may contain - or _. Leave empty to auto-generate and print it in the log.
+  access_token:
+    name: Access token
+    description: LAN API compatibility credential, at least 24 characters. Auto-generated into /data/runtime/.access-token when empty.
+  ga_measurement_id:
+    name: Analytics measurement id
+    description: GA4 measurement id. Empty disables product analytics (the upstream default is enabled).

@@ -1,0 +1,25 @@
+configuration:
+  timezone:
+    name: 时区
+    description: 容器与应用程序使用的时区，默认 Asia/Shanghai。
+  ha_url:
+    name: Home Assistant 地址
+    description: 首次启动时预填到应用里的 HA 地址，例如 http://homeassistant:8123。留空则稍后在网页设置里填写。
+  ha_token:
+    name: Home Assistant 长期访问令牌
+    description: 与 HA 地址同时填写才会预填。令牌来自 HA 个人资料 → 安全 → 长期访问令牌。
+  admin_username:
+    name: 管理员用户名
+    description: 首次启动时预置管理员（3–40 位字母数字），可免去输入初始化码。
+  admin_password:
+    name: 管理员密码
+    description: 与管理员用户名配套，8–256 位。只在尚未创建任何账号时生效。
+  setup_code:
+    name: 初始化码
+    description: 32 位以上字母数字（可含 - 或 _）。留空则每次首次启动自动生成并打印到日志。
+  access_token:
+    name: 访问令牌
+    description: 局域网 API 兼容凭据，至少 24 位。留空自动生成，保存在 /data/runtime/.access-token。
+  ga_measurement_id:
+    name: 产品统计编号
+    description: GA4 measurement id。留空表示关闭统计（上游默认开启）。
