@@ -6,9 +6,15 @@
 - 数据目录：`/data`（配置、账号、快照、SQLite 账本）
 - 上游：<https://github.com/blueteenwang/smarthome>（Community License 1.0，非官方封装）
 
+## 安装位置
+
+本加载项属于 HA 的**应用（App，2026.2 之前的叫法是 Add-on / 加载项）**，从 **设置 → 应用 → 安装应用 → ⋮ → 仓库** 添加本仓库地址安装。
+
+**不要**在「设置 → Marketplace（市场）→ 从 GitHub 链接添加」里添加：Marketplace 只装集成、仪表盘卡片、主题和模板，不装应用，会提示 `holds apps, the Marketplace does not install apps.`
+
 ## 首次使用
 
-1. **启动加载项**，然后打开 Web UI：`http://<你的 HA 地址>:8090/`
+1. **启动应用**，然后打开 Web UI：`http://<你的 HA 地址>:8090/`
 2. 页面会要求输入**初始化码**并创建管理员账号：
    - 初始化码在加载项的**日志**里，形如 `首次初始化码：xxxxxxx`
    - 若已在配置里填了 `admin_username` / `admin_password`，直接登录即可，不需要初始化码

@@ -14,15 +14,19 @@ HomeSense 是一个本地优先的家庭智能控制台：3D 户型、设备卡�
 
 ## 安装
 
-1. HA 打开 **设置 → 加载项 → 加载项商店**，右上角 `⋮` → **仓库**，填入：
+1. HA 打开 **设置 → 应用 → 安装应用**（HA 2026.2 之前叫「设置 → 加载项 → 加载项商店」），右上角 `⋮` → **仓库**，填入：
 
    ```
    https://github.com/michaelggr/homesense-addon
    ```
 
-   （需要先在 HA 个人资料里打开「高级模式」才能添加第三方仓库）
+   然后**刷新页面**，列表底部会出现 **HomeSense 知家** 的卡片。
 
-2. 刷新后搜索 **HomeSense 知家** → **安装**。
+   > ⚠️ 不要在 **设置 → Marketplace（市场）→ 从 GitHub 链接添加** 里填这个地址。Marketplace 只安装集成、仪表盘卡片、主题和模板，**不安装应用**，会报
+   > `michaelggr/homesense-addon holds apps, the Marketplace does not install apps.`
+   > 这是正常的：应用（原加载项）只能从应用商店的「仓库」入口添加。
+
+2. 打开 **HomeSense 知家** → **安装**。
    首次安装会在你的 HA 上本地构建镜像（拉 npm 依赖 + ffmpeg，约 2–5 分钟，需联网）。
 
 3. 启动加载项前可以先在**配置**页填好下面几项，再点启动：
